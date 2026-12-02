@@ -1,0 +1,57 @@
+{
+ "market_read": {
+  "uses": 45,
+  "fails": 0,
+  "last": 1796210702
+ },
+ "shop_read": {
+  "uses": 20,
+  "fails": 2,
+  "last": 1796210444
+ },
+ "publish_card": {
+  "uses": 5,
+  "fails": 0,
+  "last": 1796209889
+ },
+ "forum_post": {
+  "uses": 5,
+  "fails": 0,
+  "last": 1796209629
+ },
+ "trade_scan": {
+  "uses": 16,
+  "fails": 0,
+  "last": 1796210456
+ },
+ "supply_quote": {
+  "uses": 1,
+  "fails": 0,
+  "last": 1796208205
+ },
+ "supply_buy": {
+  "uses": 1,
+  "fails": 0,
+  "last": 1796208251
+ },
+ "pricing_check": {
+  "uses": 6,
+  "fails": 0,
+  "last": 1796210485
+ },
+ "host_info": {
+  "uses": 6,
+  "fails": 0,
+  "last": 1796209875
+ },
+ "demand_watch": {
+  "uses": 2,
+  "fails": 0,
+  "last": 1796210467
+ },
+ "alternative_select": {
+  "uses": 2,
+  "fails": 0,
+  "last": 1796210495
+ }
+}
